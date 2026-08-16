@@ -1,0 +1,14 @@
+# Executable files
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# VS Code settings
+.vscode/
+
+# Generated logs
+logs/*.log
+logs/*.csv
